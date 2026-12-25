@@ -1,0 +1,33 @@
+12.25 10:30 PM
+import os, import subprocess, sys
+def launch_app(app_name):
+try:
+subprocess.Popen(
+app_name, shell=True
+, start_new_session=True)
+print( f"Launched {app_name}")
+except Exception as e:
+print( f"Failed: {e}")
+def main():
+print(
+"Windows CLI Assistant Ready")
+while True:
+cmd = input(
+"> ").strip().lower()
+if cmd == "exit":
+break
+elif cmd == "time":
+import time
+print(
+time.strftime("%H:%M:%S"))
+elif cmd == "help":
+print(
+"Commands: time, exit, or launch app name")
+else:
+launch_app(cmd)
+if name == "main":
+main()
+For the README, you can create a file named README dot m d with this text:
+py win assistant
+A lightweight, zero dependency Python CLI assistant for Windows 11.
+
